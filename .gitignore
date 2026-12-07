@@ -1,0 +1,19 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporales y servidores locales
+*.log
+.cache/
+
+# Artefactos de despliegue locales
+releases/
+*.tar.gz
+MANIFEST.sha256.json
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
